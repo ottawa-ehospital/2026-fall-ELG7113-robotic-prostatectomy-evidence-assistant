@@ -1,0 +1,26 @@
+.env
+__pycache__/
+*.pyc
+data/*.pdf
+
+# Private environment files
+*.env
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+.venv/
+venv/
+
+# Downloaded articles and backups
+topic_evidence/
+voice_backups/
+*.bak
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Streamlit secrets
+.streamlit/secrets.toml
